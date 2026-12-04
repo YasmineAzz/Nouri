@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nouri — Build meals, understand nutrition</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header>
+    <span class="brand">Nouri</span>
+    <nav>
+      <span id="nav-user"></span>
+      <button class="btn small" id="logout-btn" hidden>Log out</button>
+    </nav>
+  </header>
+
+  <h1>Build your plate. Watch the nutrition add up.</h1>
+  <p class="tagline">Pick foods, adjust portions, see values update live.</p>
+
+  <main>
+    <div class="builder">
+      <!-- public: the plate builder -->
+      <section>
+        <h2>1 · Choose foods</h2>
+        <label for="food-search" hidden>Search foods</label>
+        <input type="search" id="food-search" placeholder="Search foods…" autocomplete="off" />
+        <div id="food-list"></div>
+        <div id="plate" aria-live="polite"></div>
+        <ul id="portions"></ul>
+        <label for="meal-name">Meal name</label>
+        <input type="text" id="meal-name" maxlength="60" placeholder="e.g. Quick breakfast" />
+        <button class="btn" id="save-btn">Save meal</button>
+        <p class="error" id="save-error" aria-live="polite"></p>
+      </section>
+
+      <!-- the live nutrition dashboard -->
+      <section>
+        <h2>2 · Nutrition</h2>
+        <div id="bars"></div>
+        <h2 class="suggestions-title">Suggestions</h2>
+        <div id="suggestions"><p class="hint">Add foods to get suggestions.</p></div>
+      </section>
+    </div>
+
+    <!-- private: the signed-in user's saved meals -->
+    <section id="meals-section" hidden>
+      <h2>My saved meals (<span id="meal-count"></span>)</h2>
+      <div id="meal-list"></div>
+    </section>
+
+    <!-- the authentication forms (hidden once logged in) -->
+    <section id="auth-section" hidden>
+      <div class="auth-grid">
+        <form id="register-form">
+          <h2>Create an account</h2>
+          <label for="reg-username">Username</label>
+          <input type="text" id="reg-username" required minlength="3" maxlength="20" autocomplete="username" />
+          <label for="reg-password">Password (8+ characters)</label>
+          <input type="password" id="reg-password" required minlength="8" autocomplete="new-password" />
+          <button class="btn" type="submit">Sign up</button>
+          <p class="error" id="reg-error" aria-live="polite"></p>
+        </form>
+        <form id="login-form">
+          <h2>Log in</h2>
+          <label for="log-username">Username</label>
+          <input type="text" id="log-username" required autocomplete="username" />
+          <label for="log-password">Password</label>
+          <input type="password" id="log-password" required autocomplete="current-password" />
+          <button class="btn" type="submit">Log in</button>
+          <p class="error" id="log-error" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Nutrient values per 100 g from <a href="https://fdc.nal.usda.gov">USDA FoodData Central</a>,
+    stored locally. For general education only.
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
