@@ -1,0 +1,4755 @@
+{
+  "source": "Nutrient values per 100 g, adapted from USDA FoodData Central (https://fdc.nal.usda.gov), stored locally.",
+  "nutrients": {
+    "calories": {
+      "label": "Calories",
+      "unit": "kcal",
+      "dailyValue": 2000
+    },
+    "protein": {
+      "label": "Protein",
+      "unit": "g",
+      "dailyValue": 50
+    },
+    "fiber": {
+      "label": "Fiber",
+      "unit": "g",
+      "dailyValue": 28
+    },
+    "sugar": {
+      "label": "Sugar",
+      "unit": "g",
+      "dailyValue": 50
+    },
+    "iron": {
+      "label": "Iron",
+      "unit": "mg",
+      "dailyValue": 18
+    },
+    "zinc": {
+      "label": "Zinc",
+      "unit": "mg",
+      "dailyValue": 11
+    },
+    "calcium": {
+      "label": "Calcium",
+      "unit": "mg",
+      "dailyValue": 1300
+    },
+    "vitaminA": {
+      "label": "Vitamin A",
+      "unit": "µg",
+      "dailyValue": 900
+    },
+    "vitaminC": {
+      "label": "Vitamin C",
+      "unit": "mg",
+      "dailyValue": 90
+    },
+    "vitaminB12": {
+      "label": "Vitamin B12",
+      "unit": "µg",
+      "dailyValue": 2.4
+    }
+  },
+  "foods": [
+    {
+      "id": "banana",
+      "name": "Banana",
+      "emoji": "🍌",
+      "grams": 118,
+      "per100g": {
+        "calories": 89,
+        "protein": 1.1,
+        "fiber": 2.6,
+        "sugar": 12.2,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 5,
+        "vitaminA": 3,
+        "vitaminC": 8.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "emoji": "🍎",
+      "grams": 182,
+      "per100g": {
+        "calories": 52,
+        "protein": 0.3,
+        "fiber": 2.4,
+        "sugar": 10.4,
+        "iron": 0.1,
+        "zinc": 0.0,
+        "calcium": 6,
+        "vitaminA": 3,
+        "vitaminC": 4.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pear",
+      "name": "Pear",
+      "emoji": "🍐",
+      "grams": 178,
+      "per100g": {
+        "calories": 57,
+        "protein": 0.4,
+        "fiber": 3.1,
+        "sugar": 9.8,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 9,
+        "vitaminA": 1,
+        "vitaminC": 4.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "emoji": "🍊",
+      "grams": 131,
+      "per100g": {
+        "calories": 47,
+        "protein": 0.9,
+        "fiber": 2.4,
+        "sugar": 9.4,
+        "iron": 0.1,
+        "zinc": 0.1,
+        "calcium": 40,
+        "vitaminA": 11,
+        "vitaminC": 53.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "mandarin",
+      "name": "Mandarin",
+      "emoji": "🍊",
+      "grams": 88,
+      "per100g": {
+        "calories": 53,
+        "protein": 0.8,
+        "fiber": 1.8,
+        "sugar": 10.6,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 37,
+        "vitaminA": 34,
+        "vitaminC": 26.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "grapefruit",
+      "name": "Grapefruit",
+      "emoji": "🍊",
+      "grams": 123,
+      "per100g": {
+        "calories": 42,
+        "protein": 0.8,
+        "fiber": 1.6,
+        "sugar": 6.9,
+        "iron": 0.1,
+        "zinc": 0.1,
+        "calcium": 22,
+        "vitaminA": 46,
+        "vitaminC": 31.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "emoji": "🍋",
+      "grams": 58,
+      "per100g": {
+        "calories": 29,
+        "protein": 1.1,
+        "fiber": 2.8,
+        "sugar": 2.5,
+        "iron": 0.6,
+        "zinc": 0.1,
+        "calcium": 26,
+        "vitaminA": 1,
+        "vitaminC": 53.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "emoji": "🍋",
+      "grams": 67,
+      "per100g": {
+        "calories": 30,
+        "protein": 0.7,
+        "fiber": 2.8,
+        "sugar": 1.7,
+        "iron": 0.6,
+        "zinc": 0.1,
+        "calcium": 33,
+        "vitaminA": 2,
+        "vitaminC": 29.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "strawberries",
+      "name": "Strawberries",
+      "emoji": "🍓",
+      "grams": 150,
+      "per100g": {
+        "calories": 32,
+        "protein": 0.7,
+        "fiber": 2.0,
+        "sugar": 4.9,
+        "iron": 0.4,
+        "zinc": 0.1,
+        "calcium": 16,
+        "vitaminA": 1,
+        "vitaminC": 58.8,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "blueberries",
+      "name": "Blueberries",
+      "emoji": "🫐",
+      "grams": 148,
+      "per100g": {
+        "calories": 57,
+        "protein": 0.7,
+        "fiber": 2.4,
+        "sugar": 10.0,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 6,
+        "vitaminA": 3,
+        "vitaminC": 9.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "raspberries",
+      "name": "Raspberries",
+      "emoji": "🍇",
+      "grams": 123,
+      "per100g": {
+        "calories": 52,
+        "protein": 1.2,
+        "fiber": 6.5,
+        "sugar": 4.4,
+        "iron": 0.7,
+        "zinc": 0.4,
+        "calcium": 25,
+        "vitaminA": 2,
+        "vitaminC": 26.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "blackberries",
+      "name": "Blackberries",
+      "emoji": "🫐",
+      "grams": 144,
+      "per100g": {
+        "calories": 43,
+        "protein": 1.4,
+        "fiber": 5.3,
+        "sugar": 4.9,
+        "iron": 0.6,
+        "zinc": 0.5,
+        "calcium": 29,
+        "vitaminA": 11,
+        "vitaminC": 21.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "grapes",
+      "name": "Grapes",
+      "emoji": "🍇",
+      "grams": 92,
+      "per100g": {
+        "calories": 69,
+        "protein": 0.7,
+        "fiber": 0.9,
+        "sugar": 15.5,
+        "iron": 0.4,
+        "zinc": 0.1,
+        "calcium": 10,
+        "vitaminA": 3,
+        "vitaminC": 3.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cherries",
+      "name": "Cherries",
+      "emoji": "🍒",
+      "grams": 138,
+      "per100g": {
+        "calories": 63,
+        "protein": 1.1,
+        "fiber": 2.1,
+        "sugar": 12.8,
+        "iron": 0.4,
+        "zinc": 0.1,
+        "calcium": 13,
+        "vitaminA": 3,
+        "vitaminC": 7.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "watermelon",
+      "name": "Watermelon",
+      "emoji": "🍉",
+      "grams": 152,
+      "per100g": {
+        "calories": 30,
+        "protein": 0.6,
+        "fiber": 0.4,
+        "sugar": 6.2,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 7,
+        "vitaminA": 28,
+        "vitaminC": 8.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cantaloupe",
+      "name": "Cantaloupe",
+      "emoji": "🍈",
+      "grams": 160,
+      "per100g": {
+        "calories": 34,
+        "protein": 0.8,
+        "fiber": 0.9,
+        "sugar": 7.9,
+        "iron": 0.2,
+        "zinc": 0.2,
+        "calcium": 9,
+        "vitaminA": 169,
+        "vitaminC": 36.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "honeydew",
+      "name": "Honeydew melon",
+      "emoji": "🍈",
+      "grams": 170,
+      "per100g": {
+        "calories": 36,
+        "protein": 0.5,
+        "fiber": 0.8,
+        "sugar": 8.1,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 6,
+        "vitaminA": 3,
+        "vitaminC": 18.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "emoji": "🍍",
+      "grams": 165,
+      "per100g": {
+        "calories": 50,
+        "protein": 0.5,
+        "fiber": 1.4,
+        "sugar": 9.9,
+        "iron": 0.3,
+        "zinc": 0.1,
+        "calcium": 13,
+        "vitaminA": 3,
+        "vitaminC": 47.8,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "emoji": "🥭",
+      "grams": 165,
+      "per100g": {
+        "calories": 60,
+        "protein": 0.8,
+        "fiber": 1.6,
+        "sugar": 13.7,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 11,
+        "vitaminA": 54,
+        "vitaminC": 36.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "papaya",
+      "name": "Papaya",
+      "emoji": "🥭",
+      "grams": 145,
+      "per100g": {
+        "calories": 43,
+        "protein": 0.5,
+        "fiber": 1.7,
+        "sugar": 7.8,
+        "iron": 0.3,
+        "zinc": 0.1,
+        "calcium": 20,
+        "vitaminA": 47,
+        "vitaminC": 60.9,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "emoji": "🥝",
+      "grams": 69,
+      "per100g": {
+        "calories": 61,
+        "protein": 1.1,
+        "fiber": 3.0,
+        "sugar": 9.0,
+        "iron": 0.3,
+        "zinc": 0.1,
+        "calcium": 34,
+        "vitaminA": 4,
+        "vitaminC": 92.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "emoji": "🍑",
+      "grams": 150,
+      "per100g": {
+        "calories": 39,
+        "protein": 0.9,
+        "fiber": 1.5,
+        "sugar": 8.4,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 6,
+        "vitaminA": 16,
+        "vitaminC": 6.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "nectarine",
+      "name": "Nectarine",
+      "emoji": "🍑",
+      "grams": 142,
+      "per100g": {
+        "calories": 44,
+        "protein": 1.1,
+        "fiber": 1.7,
+        "sugar": 7.9,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 6,
+        "vitaminA": 17,
+        "vitaminC": 5.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "emoji": "🍑",
+      "grams": 66,
+      "per100g": {
+        "calories": 46,
+        "protein": 0.7,
+        "fiber": 1.4,
+        "sugar": 9.9,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 6,
+        "vitaminA": 17,
+        "vitaminC": 9.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "apricot",
+      "name": "Apricot",
+      "emoji": "🍑",
+      "grams": 35,
+      "per100g": {
+        "calories": 48,
+        "protein": 1.4,
+        "fiber": 2.0,
+        "sugar": 9.2,
+        "iron": 0.4,
+        "zinc": 0.2,
+        "calcium": 13,
+        "vitaminA": 96,
+        "vitaminC": 10.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "emoji": "🥑",
+      "grams": 68,
+      "per100g": {
+        "calories": 160,
+        "protein": 2.0,
+        "fiber": 6.7,
+        "sugar": 0.7,
+        "iron": 0.6,
+        "zinc": 0.6,
+        "calcium": 12,
+        "vitaminA": 7,
+        "vitaminC": 10.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pomegranate",
+      "name": "Pomegranate",
+      "emoji": "🍎",
+      "grams": 87,
+      "per100g": {
+        "calories": 83,
+        "protein": 1.7,
+        "fiber": 4.0,
+        "sugar": 13.7,
+        "iron": 0.3,
+        "zinc": 0.4,
+        "calcium": 10,
+        "vitaminA": 0,
+        "vitaminC": 10.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "fig",
+      "name": "Fig",
+      "emoji": "🍐",
+      "grams": 50,
+      "per100g": {
+        "calories": 74,
+        "protein": 0.8,
+        "fiber": 2.9,
+        "sugar": 16.3,
+        "iron": 0.4,
+        "zinc": 0.2,
+        "calcium": 35,
+        "vitaminA": 7,
+        "vitaminC": 2.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "dates",
+      "name": "Dates",
+      "emoji": "🍯",
+      "grams": 24,
+      "per100g": {
+        "calories": 277,
+        "protein": 1.8,
+        "fiber": 6.7,
+        "sugar": 66.5,
+        "iron": 0.9,
+        "zinc": 0.4,
+        "calcium": 64,
+        "vitaminA": 7,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "raisins",
+      "name": "Raisins",
+      "emoji": "🍇",
+      "grams": 40,
+      "per100g": {
+        "calories": 299,
+        "protein": 3.1,
+        "fiber": 3.7,
+        "sugar": 59.2,
+        "iron": 1.9,
+        "zinc": 0.2,
+        "calcium": 50,
+        "vitaminA": 0,
+        "vitaminC": 2.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "prunes",
+      "name": "Prunes",
+      "emoji": "🍑",
+      "grams": 30,
+      "per100g": {
+        "calories": 240,
+        "protein": 2.2,
+        "fiber": 7.1,
+        "sugar": 38.1,
+        "iron": 0.9,
+        "zinc": 0.4,
+        "calcium": 43,
+        "vitaminA": 39,
+        "vitaminC": 0.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cranberries",
+      "name": "Cranberries",
+      "emoji": "🍒",
+      "grams": 100,
+      "per100g": {
+        "calories": 46,
+        "protein": 0.4,
+        "fiber": 3.6,
+        "sugar": 4.3,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 8,
+        "vitaminA": 3,
+        "vitaminC": 14.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "coconut",
+      "name": "Coconut",
+      "emoji": "🥥",
+      "grams": 45,
+      "per100g": {
+        "calories": 354,
+        "protein": 3.3,
+        "fiber": 9.0,
+        "sugar": 6.2,
+        "iron": 2.4,
+        "zinc": 1.1,
+        "calcium": 14,
+        "vitaminA": 0,
+        "vitaminC": 3.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "guava",
+      "name": "Guava",
+      "emoji": "🍈",
+      "grams": 55,
+      "per100g": {
+        "calories": 68,
+        "protein": 2.6,
+        "fiber": 5.4,
+        "sugar": 8.9,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 18,
+        "vitaminA": 31,
+        "vitaminC": 228.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "passionfruit",
+      "name": "Passion fruit",
+      "emoji": "🍈",
+      "grams": 36,
+      "per100g": {
+        "calories": 97,
+        "protein": 2.2,
+        "fiber": 10.4,
+        "sugar": 11.2,
+        "iron": 1.6,
+        "zinc": 0.1,
+        "calcium": 12,
+        "vitaminA": 64,
+        "vitaminC": 30.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "lychee",
+      "name": "Lychee",
+      "emoji": "🍒",
+      "grams": 96,
+      "per100g": {
+        "calories": 66,
+        "protein": 0.8,
+        "fiber": 1.3,
+        "sugar": 15.2,
+        "iron": 0.3,
+        "zinc": 0.1,
+        "calcium": 5,
+        "vitaminA": 0,
+        "vitaminC": 71.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "persimmon",
+      "name": "Persimmon",
+      "emoji": "🍊",
+      "grams": 168,
+      "per100g": {
+        "calories": 70,
+        "protein": 0.6,
+        "fiber": 3.6,
+        "sugar": 12.5,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 8,
+        "vitaminA": 81,
+        "vitaminC": 7.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "plantain",
+      "name": "Plantain",
+      "emoji": "🍌",
+      "grams": 120,
+      "per100g": {
+        "calories": 122,
+        "protein": 1.3,
+        "fiber": 2.3,
+        "sugar": 15.0,
+        "iron": 0.6,
+        "zinc": 0.1,
+        "calcium": 3,
+        "vitaminA": 56,
+        "vitaminC": 18.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "dragonfruit",
+      "name": "Dragon fruit",
+      "emoji": "🍈",
+      "grams": 100,
+      "per100g": {
+        "calories": 60,
+        "protein": 1.2,
+        "fiber": 3.0,
+        "sugar": 8.0,
+        "iron": 0.7,
+        "zinc": 0.4,
+        "calcium": 9,
+        "vitaminA": 0,
+        "vitaminC": 2.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "starfruit",
+      "name": "Starfruit",
+      "emoji": "🍈",
+      "grams": 91,
+      "per100g": {
+        "calories": 31,
+        "protein": 1.0,
+        "fiber": 2.8,
+        "sugar": 4.0,
+        "iron": 0.1,
+        "zinc": 0.1,
+        "calcium": 3,
+        "vitaminA": 3,
+        "vitaminC": 34.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "olives",
+      "name": "Olives",
+      "emoji": "🫒",
+      "grams": 15,
+      "per100g": {
+        "calories": 115,
+        "protein": 0.8,
+        "fiber": 3.2,
+        "sugar": 0.0,
+        "iron": 3.3,
+        "zinc": 0.2,
+        "calcium": 88,
+        "vitaminA": 20,
+        "vitaminC": 0.9,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "applesauce",
+      "name": "Apple sauce",
+      "emoji": "🍎",
+      "grams": 120,
+      "per100g": {
+        "calories": 43,
+        "protein": 0.2,
+        "fiber": 1.2,
+        "sugar": 9.4,
+        "iron": 0.2,
+        "zinc": 0.0,
+        "calcium": 3,
+        "vitaminA": 1,
+        "vitaminC": 1.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "fruitsalad",
+      "name": "Fruit salad",
+      "emoji": "🍇",
+      "grams": 150,
+      "per100g": {
+        "calories": 50,
+        "protein": 0.6,
+        "fiber": 1.5,
+        "sugar": 10.0,
+        "iron": 0.3,
+        "zinc": 0.1,
+        "calcium": 10,
+        "vitaminA": 20,
+        "vitaminC": 20.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "orangejuice",
+      "name": "Orange juice",
+      "emoji": "🧃",
+      "grams": 248,
+      "per100g": {
+        "calories": 45,
+        "protein": 0.7,
+        "fiber": 0.2,
+        "sugar": 8.4,
+        "iron": 0.2,
+        "zinc": 0.0,
+        "calcium": 11,
+        "vitaminA": 10,
+        "vitaminC": 50.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "applejuice",
+      "name": "Apple juice",
+      "emoji": "🧃",
+      "grams": 248,
+      "per100g": {
+        "calories": 46,
+        "protein": 0.1,
+        "fiber": 0.2,
+        "sugar": 9.6,
+        "iron": 0.1,
+        "zinc": 0.0,
+        "calcium": 8,
+        "vitaminA": 0,
+        "vitaminC": 0.9,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "emoji": "🥬",
+      "grams": 30,
+      "per100g": {
+        "calories": 23,
+        "protein": 2.9,
+        "fiber": 2.2,
+        "sugar": 0.4,
+        "iron": 2.7,
+        "zinc": 0.5,
+        "calcium": 99,
+        "vitaminA": 469,
+        "vitaminC": 28.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "kale",
+      "name": "Kale",
+      "emoji": "🥬",
+      "grams": 35,
+      "per100g": {
+        "calories": 49,
+        "protein": 4.3,
+        "fiber": 3.6,
+        "sugar": 2.3,
+        "iron": 1.5,
+        "zinc": 0.6,
+        "calcium": 150,
+        "vitaminA": 241,
+        "vitaminC": 120.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "emoji": "🥬",
+      "grams": 47,
+      "per100g": {
+        "calories": 15,
+        "protein": 1.4,
+        "fiber": 1.3,
+        "sugar": 0.8,
+        "iron": 0.9,
+        "zinc": 0.2,
+        "calcium": 36,
+        "vitaminA": 436,
+        "vitaminC": 9.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "arugula",
+      "name": "Arugula",
+      "emoji": "🥬",
+      "grams": 20,
+      "per100g": {
+        "calories": 25,
+        "protein": 2.6,
+        "fiber": 1.6,
+        "sugar": 2.1,
+        "iron": 1.5,
+        "zinc": 0.5,
+        "calcium": 160,
+        "vitaminA": 119,
+        "vitaminC": 15.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "chard",
+      "name": "Swiss chard",
+      "emoji": "🥬",
+      "grams": 36,
+      "per100g": {
+        "calories": 19,
+        "protein": 1.8,
+        "fiber": 1.6,
+        "sugar": 1.1,
+        "iron": 1.8,
+        "zinc": 0.4,
+        "calcium": 51,
+        "vitaminA": 306,
+        "vitaminC": 30.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "broccoli",
+      "name": "Broccoli",
+      "emoji": "🥦",
+      "grams": 91,
+      "per100g": {
+        "calories": 34,
+        "protein": 2.8,
+        "fiber": 2.6,
+        "sugar": 1.7,
+        "iron": 0.7,
+        "zinc": 0.4,
+        "calcium": 47,
+        "vitaminA": 31,
+        "vitaminC": 89.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "emoji": "🥦",
+      "grams": 107,
+      "per100g": {
+        "calories": 25,
+        "protein": 1.9,
+        "fiber": 2.0,
+        "sugar": 1.9,
+        "iron": 0.4,
+        "zinc": 0.3,
+        "calcium": 22,
+        "vitaminA": 0,
+        "vitaminC": 48.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "brusselssprouts",
+      "name": "Brussels sprouts",
+      "emoji": "🥬",
+      "grams": 88,
+      "per100g": {
+        "calories": 43,
+        "protein": 3.4,
+        "fiber": 3.8,
+        "sugar": 2.2,
+        "iron": 1.4,
+        "zinc": 0.4,
+        "calcium": 42,
+        "vitaminA": 38,
+        "vitaminC": 85.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "emoji": "🥬",
+      "grams": 89,
+      "per100g": {
+        "calories": 25,
+        "protein": 1.3,
+        "fiber": 2.5,
+        "sugar": 3.2,
+        "iron": 0.5,
+        "zinc": 0.2,
+        "calcium": 40,
+        "vitaminA": 5,
+        "vitaminC": 36.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "redcabbage",
+      "name": "Red cabbage",
+      "emoji": "🥬",
+      "grams": 89,
+      "per100g": {
+        "calories": 31,
+        "protein": 1.4,
+        "fiber": 2.1,
+        "sugar": 3.8,
+        "iron": 0.8,
+        "zinc": 0.2,
+        "calcium": 45,
+        "vitaminA": 56,
+        "vitaminC": 57.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "bokchoy",
+      "name": "Bok choy",
+      "emoji": "🥬",
+      "grams": 85,
+      "per100g": {
+        "calories": 13,
+        "protein": 1.5,
+        "fiber": 1.0,
+        "sugar": 1.2,
+        "iron": 0.8,
+        "zinc": 0.2,
+        "calcium": 105,
+        "vitaminA": 223,
+        "vitaminC": 45.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "emoji": "🥕",
+      "grams": 61,
+      "per100g": {
+        "calories": 41,
+        "protein": 0.9,
+        "fiber": 2.8,
+        "sugar": 4.7,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 33,
+        "vitaminA": 835,
+        "vitaminC": 5.9,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "sweetpotato",
+      "name": "Sweet potato",
+      "emoji": "🍠",
+      "grams": 130,
+      "per100g": {
+        "calories": 86,
+        "protein": 1.6,
+        "fiber": 3.0,
+        "sugar": 4.2,
+        "iron": 0.6,
+        "zinc": 0.3,
+        "calcium": 30,
+        "vitaminA": 709,
+        "vitaminC": 2.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "potato",
+      "name": "Potato (boiled)",
+      "emoji": "🥔",
+      "grams": 136,
+      "per100g": {
+        "calories": 87,
+        "protein": 1.9,
+        "fiber": 1.8,
+        "sugar": 0.9,
+        "iron": 0.3,
+        "zinc": 0.3,
+        "calcium": 5,
+        "vitaminA": 0,
+        "vitaminC": 13.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "beet",
+      "name": "Beet",
+      "emoji": "🍠",
+      "grams": 82,
+      "per100g": {
+        "calories": 43,
+        "protein": 1.6,
+        "fiber": 2.8,
+        "sugar": 6.8,
+        "iron": 0.8,
+        "zinc": 0.4,
+        "calcium": 16,
+        "vitaminA": 2,
+        "vitaminC": 4.9,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "radish",
+      "name": "Radish",
+      "emoji": "🥕",
+      "grams": 58,
+      "per100g": {
+        "calories": 16,
+        "protein": 0.7,
+        "fiber": 1.6,
+        "sugar": 1.9,
+        "iron": 0.3,
+        "zinc": 0.3,
+        "calcium": 25,
+        "vitaminA": 0,
+        "vitaminC": 14.8,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "turnip",
+      "name": "Turnip",
+      "emoji": "🥔",
+      "grams": 122,
+      "per100g": {
+        "calories": 28,
+        "protein": 0.9,
+        "fiber": 1.8,
+        "sugar": 3.8,
+        "iron": 0.3,
+        "zinc": 0.3,
+        "calcium": 30,
+        "vitaminA": 0,
+        "vitaminC": 21.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "parsnip",
+      "name": "Parsnip",
+      "emoji": "🥕",
+      "grams": 133,
+      "per100g": {
+        "calories": 75,
+        "protein": 1.2,
+        "fiber": 4.9,
+        "sugar": 4.8,
+        "iron": 0.6,
+        "zinc": 0.6,
+        "calcium": 36,
+        "vitaminA": 0,
+        "vitaminC": 17.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "emoji": "🍅",
+      "grams": 123,
+      "per100g": {
+        "calories": 18,
+        "protein": 0.9,
+        "fiber": 1.2,
+        "sugar": 2.6,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 10,
+        "vitaminA": 42,
+        "vitaminC": 13.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cherrytomatoes",
+      "name": "Cherry tomatoes",
+      "emoji": "🍅",
+      "grams": 75,
+      "per100g": {
+        "calories": 18,
+        "protein": 0.9,
+        "fiber": 1.2,
+        "sugar": 2.6,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 10,
+        "vitaminA": 42,
+        "vitaminC": 13.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "redpepper",
+      "name": "Red bell pepper",
+      "emoji": "🫑",
+      "grams": 75,
+      "per100g": {
+        "calories": 31,
+        "protein": 1.0,
+        "fiber": 2.1,
+        "sugar": 4.2,
+        "iron": 0.4,
+        "zinc": 0.3,
+        "calcium": 7,
+        "vitaminA": 157,
+        "vitaminC": 127.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "greenpepper",
+      "name": "Green bell pepper",
+      "emoji": "🫑",
+      "grams": 75,
+      "per100g": {
+        "calories": 20,
+        "protein": 0.9,
+        "fiber": 1.7,
+        "sugar": 2.4,
+        "iron": 0.3,
+        "zinc": 0.1,
+        "calcium": 10,
+        "vitaminA": 18,
+        "vitaminC": 80.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "yellowpepper",
+      "name": "Yellow bell pepper",
+      "emoji": "🫑",
+      "grams": 75,
+      "per100g": {
+        "calories": 27,
+        "protein": 1.0,
+        "fiber": 0.9,
+        "sugar": 2.5,
+        "iron": 0.5,
+        "zinc": 0.2,
+        "calcium": 11,
+        "vitaminA": 10,
+        "vitaminC": 183.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "jalapeno",
+      "name": "Jalapeño",
+      "emoji": "🌶️",
+      "grams": 14,
+      "per100g": {
+        "calories": 29,
+        "protein": 0.9,
+        "fiber": 2.8,
+        "sugar": 4.1,
+        "iron": 0.3,
+        "zinc": 0.1,
+        "calcium": 12,
+        "vitaminA": 54,
+        "vitaminC": 118.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "emoji": "🥒",
+      "grams": 52,
+      "per100g": {
+        "calories": 15,
+        "protein": 0.7,
+        "fiber": 0.5,
+        "sugar": 1.7,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 16,
+        "vitaminA": 5,
+        "vitaminC": 2.8,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "emoji": "🥒",
+      "grams": 124,
+      "per100g": {
+        "calories": 17,
+        "protein": 1.2,
+        "fiber": 1.0,
+        "sugar": 2.5,
+        "iron": 0.4,
+        "zinc": 0.3,
+        "calcium": 16,
+        "vitaminA": 10,
+        "vitaminC": 17.9,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "eggplant",
+      "name": "Eggplant",
+      "emoji": "🍆",
+      "grams": 82,
+      "per100g": {
+        "calories": 25,
+        "protein": 1.0,
+        "fiber": 3.0,
+        "sugar": 3.5,
+        "iron": 0.2,
+        "zinc": 0.2,
+        "calcium": 9,
+        "vitaminA": 1,
+        "vitaminC": 2.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "emoji": "🎃",
+      "grams": 116,
+      "per100g": {
+        "calories": 26,
+        "protein": 1.0,
+        "fiber": 0.5,
+        "sugar": 2.8,
+        "iron": 0.8,
+        "zinc": 0.3,
+        "calcium": 21,
+        "vitaminA": 426,
+        "vitaminC": 9.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "butternut",
+      "name": "Butternut squash",
+      "emoji": "🎃",
+      "grams": 140,
+      "per100g": {
+        "calories": 45,
+        "protein": 1.0,
+        "fiber": 2.0,
+        "sugar": 2.2,
+        "iron": 0.7,
+        "zinc": 0.2,
+        "calcium": 48,
+        "vitaminA": 532,
+        "vitaminC": 21.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "greenbeans",
+      "name": "Green beans",
+      "emoji": "🫛",
+      "grams": 100,
+      "per100g": {
+        "calories": 31,
+        "protein": 1.8,
+        "fiber": 2.7,
+        "sugar": 3.3,
+        "iron": 1.0,
+        "zinc": 0.2,
+        "calcium": 37,
+        "vitaminA": 35,
+        "vitaminC": 12.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "greenpeas",
+      "name": "Green peas",
+      "emoji": "🫛",
+      "grams": 80,
+      "per100g": {
+        "calories": 81,
+        "protein": 5.4,
+        "fiber": 5.7,
+        "sugar": 5.7,
+        "iron": 1.5,
+        "zinc": 1.2,
+        "calcium": 25,
+        "vitaminA": 38,
+        "vitaminC": 40.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "snappeas",
+      "name": "Snap peas",
+      "emoji": "🫛",
+      "grams": 63,
+      "per100g": {
+        "calories": 42,
+        "protein": 2.8,
+        "fiber": 2.6,
+        "sugar": 4.0,
+        "iron": 2.1,
+        "zinc": 0.3,
+        "calcium": 43,
+        "vitaminA": 54,
+        "vitaminC": 60.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "edamame",
+      "name": "Edamame",
+      "emoji": "🫛",
+      "grams": 78,
+      "per100g": {
+        "calories": 121,
+        "protein": 11.9,
+        "fiber": 5.2,
+        "sugar": 2.2,
+        "iron": 2.3,
+        "zinc": 1.4,
+        "calcium": 63,
+        "vitaminA": 15,
+        "vitaminC": 6.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "corn",
+      "name": "Corn kernels",
+      "emoji": "🌽",
+      "grams": 90,
+      "per100g": {
+        "calories": 86,
+        "protein": 3.3,
+        "fiber": 2.0,
+        "sugar": 3.4,
+        "iron": 0.5,
+        "zinc": 0.5,
+        "calcium": 2,
+        "vitaminA": 9,
+        "vitaminC": 6.8,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "onion",
+      "name": "Onion",
+      "emoji": "🧅",
+      "grams": 110,
+      "per100g": {
+        "calories": 40,
+        "protein": 1.1,
+        "fiber": 1.7,
+        "sugar": 4.2,
+        "iron": 0.2,
+        "zinc": 0.2,
+        "calcium": 23,
+        "vitaminA": 0,
+        "vitaminC": 7.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "redonion",
+      "name": "Red onion",
+      "emoji": "🧅",
+      "grams": 110,
+      "per100g": {
+        "calories": 40,
+        "protein": 1.1,
+        "fiber": 1.7,
+        "sugar": 4.2,
+        "iron": 0.2,
+        "zinc": 0.2,
+        "calcium": 23,
+        "vitaminA": 0,
+        "vitaminC": 7.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "emoji": "🧄",
+      "grams": 9,
+      "per100g": {
+        "calories": 149,
+        "protein": 6.4,
+        "fiber": 2.1,
+        "sugar": 1.0,
+        "iron": 1.7,
+        "zinc": 1.2,
+        "calcium": 181,
+        "vitaminA": 0,
+        "vitaminC": 31.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "emoji": "🫚",
+      "grams": 11,
+      "per100g": {
+        "calories": 80,
+        "protein": 1.8,
+        "fiber": 2.0,
+        "sugar": 1.7,
+        "iron": 0.6,
+        "zinc": 0.3,
+        "calcium": 16,
+        "vitaminA": 0,
+        "vitaminC": 5.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "mushrooms",
+      "name": "Mushrooms",
+      "emoji": "🍄",
+      "grams": 70,
+      "per100g": {
+        "calories": 22,
+        "protein": 3.1,
+        "fiber": 1.0,
+        "sugar": 2.0,
+        "iron": 0.5,
+        "zinc": 0.5,
+        "calcium": 3,
+        "vitaminA": 0,
+        "vitaminC": 2.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "portobello",
+      "name": "Portobello",
+      "emoji": "🍄",
+      "grams": 84,
+      "per100g": {
+        "calories": 22,
+        "protein": 2.1,
+        "fiber": 1.3,
+        "sugar": 2.5,
+        "iron": 0.3,
+        "zinc": 0.5,
+        "calcium": 3,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "shiitake",
+      "name": "Shiitake",
+      "emoji": "🍄",
+      "grams": 76,
+      "per100g": {
+        "calories": 34,
+        "protein": 2.2,
+        "fiber": 2.5,
+        "sugar": 2.4,
+        "iron": 0.4,
+        "zinc": 1.0,
+        "calcium": 2,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "celery",
+      "name": "Celery",
+      "emoji": "🥬",
+      "grams": 40,
+      "per100g": {
+        "calories": 14,
+        "protein": 0.7,
+        "fiber": 1.6,
+        "sugar": 1.3,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 40,
+        "vitaminA": 22,
+        "vitaminC": 3.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "asparagus",
+      "name": "Asparagus",
+      "emoji": "🥦",
+      "grams": 90,
+      "per100g": {
+        "calories": 20,
+        "protein": 2.2,
+        "fiber": 2.1,
+        "sugar": 1.9,
+        "iron": 2.1,
+        "zinc": 0.5,
+        "calcium": 24,
+        "vitaminA": 38,
+        "vitaminC": 5.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "artichoke",
+      "name": "Artichoke",
+      "emoji": "🥬",
+      "grams": 120,
+      "per100g": {
+        "calories": 47,
+        "protein": 3.3,
+        "fiber": 5.4,
+        "sugar": 1.0,
+        "iron": 1.3,
+        "zinc": 0.5,
+        "calcium": 44,
+        "vitaminA": 1,
+        "vitaminC": 11.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "leek",
+      "name": "Leek",
+      "emoji": "🧅",
+      "grams": 89,
+      "per100g": {
+        "calories": 61,
+        "protein": 1.5,
+        "fiber": 1.8,
+        "sugar": 3.9,
+        "iron": 2.1,
+        "zinc": 0.1,
+        "calcium": 59,
+        "vitaminA": 83,
+        "vitaminC": 12.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "fennel",
+      "name": "Fennel",
+      "emoji": "🥬",
+      "grams": 87,
+      "per100g": {
+        "calories": 31,
+        "protein": 1.2,
+        "fiber": 3.1,
+        "sugar": 3.9,
+        "iron": 0.7,
+        "zinc": 0.2,
+        "calcium": 49,
+        "vitaminA": 7,
+        "vitaminC": 12.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "okra",
+      "name": "Okra",
+      "emoji": "🫛",
+      "grams": 100,
+      "per100g": {
+        "calories": 33,
+        "protein": 1.9,
+        "fiber": 3.2,
+        "sugar": 1.5,
+        "iron": 0.6,
+        "zinc": 0.6,
+        "calcium": 82,
+        "vitaminA": 36,
+        "vitaminC": 23.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "seaweed",
+      "name": "Seaweed (nori)",
+      "emoji": "🥬",
+      "grams": 10,
+      "per100g": {
+        "calories": 45,
+        "protein": 6.0,
+        "fiber": 0.5,
+        "sugar": 0.5,
+        "iron": 1.8,
+        "zinc": 1.0,
+        "calcium": 70,
+        "vitaminA": 260,
+        "vitaminC": 3.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "sauerkraut",
+      "name": "Sauerkraut",
+      "emoji": "🥬",
+      "grams": 75,
+      "per100g": {
+        "calories": 19,
+        "protein": 0.9,
+        "fiber": 2.9,
+        "sugar": 1.8,
+        "iron": 1.5,
+        "zinc": 0.2,
+        "calcium": 30,
+        "vitaminA": 1,
+        "vitaminC": 14.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pickles",
+      "name": "Pickles",
+      "emoji": "🥒",
+      "grams": 65,
+      "per100g": {
+        "calories": 11,
+        "protein": 0.3,
+        "fiber": 1.2,
+        "sugar": 1.1,
+        "iron": 0.4,
+        "zinc": 0.1,
+        "calcium": 5,
+        "vitaminA": 10,
+        "vitaminC": 1.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "whiterice",
+      "name": "White rice (cooked)",
+      "emoji": "🍚",
+      "grams": 158,
+      "per100g": {
+        "calories": 130,
+        "protein": 2.7,
+        "fiber": 0.4,
+        "sugar": 0.1,
+        "iron": 1.2,
+        "zinc": 0.5,
+        "calcium": 10,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "brownrice",
+      "name": "Brown rice (cooked)",
+      "emoji": "🍚",
+      "grams": 195,
+      "per100g": {
+        "calories": 112,
+        "protein": 2.3,
+        "fiber": 1.8,
+        "sugar": 0.2,
+        "iron": 0.5,
+        "zinc": 0.6,
+        "calcium": 10,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "wildrice",
+      "name": "Wild rice (cooked)",
+      "emoji": "🍚",
+      "grams": 164,
+      "per100g": {
+        "calories": 101,
+        "protein": 4.0,
+        "fiber": 1.8,
+        "sugar": 0.7,
+        "iron": 0.6,
+        "zinc": 1.3,
+        "calcium": 3,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "quinoa",
+      "name": "Quinoa (cooked)",
+      "emoji": "🌾",
+      "grams": 185,
+      "per100g": {
+        "calories": 120,
+        "protein": 4.4,
+        "fiber": 2.8,
+        "sugar": 0.9,
+        "iron": 1.5,
+        "zinc": 1.1,
+        "calcium": 17,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "couscous",
+      "name": "Couscous (cooked)",
+      "emoji": "🍚",
+      "grams": 157,
+      "per100g": {
+        "calories": 112,
+        "protein": 3.8,
+        "fiber": 1.4,
+        "sugar": 0.1,
+        "iron": 0.4,
+        "zinc": 0.3,
+        "calcium": 8,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "bulgur",
+      "name": "Bulgur (cooked)",
+      "emoji": "🌾",
+      "grams": 182,
+      "per100g": {
+        "calories": 83,
+        "protein": 3.1,
+        "fiber": 4.5,
+        "sugar": 0.1,
+        "iron": 1.0,
+        "zinc": 0.6,
+        "calcium": 10,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "barley",
+      "name": "Barley (cooked)",
+      "emoji": "🌾",
+      "grams": 157,
+      "per100g": {
+        "calories": 123,
+        "protein": 2.3,
+        "fiber": 3.8,
+        "sugar": 0.3,
+        "iron": 1.3,
+        "zinc": 0.8,
+        "calcium": 11,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "oats",
+      "name": "Oats (dry)",
+      "emoji": "🥣",
+      "grams": 40,
+      "per100g": {
+        "calories": 389,
+        "protein": 16.9,
+        "fiber": 10.6,
+        "sugar": 1.0,
+        "iron": 4.7,
+        "zinc": 4.0,
+        "calcium": 54,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "oatmeal",
+      "name": "Oatmeal (cooked)",
+      "emoji": "🥣",
+      "grams": 234,
+      "per100g": {
+        "calories": 71,
+        "protein": 2.5,
+        "fiber": 1.7,
+        "sugar": 0.3,
+        "iron": 0.9,
+        "zinc": 1.0,
+        "calcium": 9,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "granola",
+      "name": "Granola",
+      "emoji": "🥣",
+      "grams": 30,
+      "per100g": {
+        "calories": 471,
+        "protein": 10.0,
+        "fiber": 7.0,
+        "sugar": 20.0,
+        "iron": 2.7,
+        "zinc": 2.3,
+        "calcium": 61,
+        "vitaminA": 1,
+        "vitaminC": 0.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cornflakes",
+      "name": "Corn flakes",
+      "emoji": "🥣",
+      "grams": 28,
+      "per100g": {
+        "calories": 357,
+        "protein": 7.5,
+        "fiber": 3.3,
+        "sugar": 8.0,
+        "iron": 7.9,
+        "zinc": 0.3,
+        "calcium": 5,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "muesli",
+      "name": "Muesli",
+      "emoji": "🥣",
+      "grams": 45,
+      "per100g": {
+        "calories": 340,
+        "protein": 9.7,
+        "fiber": 7.3,
+        "sugar": 13.0,
+        "iron": 3.6,
+        "zinc": 2.1,
+        "calcium": 52,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "whitebread",
+      "name": "White bread",
+      "emoji": "🍞",
+      "grams": 28,
+      "per100g": {
+        "calories": 265,
+        "protein": 9.0,
+        "fiber": 2.7,
+        "sugar": 5.0,
+        "iron": 3.6,
+        "zinc": 0.7,
+        "calcium": 144,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "bread",
+      "name": "Whole-wheat bread",
+      "emoji": "🍞",
+      "grams": 32,
+      "per100g": {
+        "calories": 247,
+        "protein": 13.0,
+        "fiber": 6.0,
+        "sugar": 4.3,
+        "iron": 2.5,
+        "zinc": 1.8,
+        "calcium": 107,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "ryebread",
+      "name": "Rye bread",
+      "emoji": "🍞",
+      "grams": 32,
+      "per100g": {
+        "calories": 259,
+        "protein": 8.5,
+        "fiber": 5.8,
+        "sugar": 3.9,
+        "iron": 2.8,
+        "zinc": 1.1,
+        "calcium": 73,
+        "vitaminA": 0,
+        "vitaminC": 0.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "sourdough",
+      "name": "Sourdough bread",
+      "emoji": "🍞",
+      "grams": 36,
+      "per100g": {
+        "calories": 272,
+        "protein": 10.8,
+        "fiber": 2.4,
+        "sugar": 2.0,
+        "iron": 3.3,
+        "zinc": 0.9,
+        "calcium": 54,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "baguette",
+      "name": "Baguette",
+      "emoji": "🥖",
+      "grams": 40,
+      "per100g": {
+        "calories": 272,
+        "protein": 9.0,
+        "fiber": 2.3,
+        "sugar": 2.4,
+        "iron": 3.0,
+        "zinc": 0.9,
+        "calcium": 50,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pita",
+      "name": "Pita (whole-wheat)",
+      "emoji": "🫓",
+      "grams": 60,
+      "per100g": {
+        "calories": 275,
+        "protein": 9.1,
+        "fiber": 2.2,
+        "sugar": 0.8,
+        "iron": 3.1,
+        "zinc": 1.5,
+        "calcium": 15,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "naan",
+      "name": "Naan",
+      "emoji": "🫓",
+      "grams": 90,
+      "per100g": {
+        "calories": 310,
+        "protein": 8.7,
+        "fiber": 2.2,
+        "sugar": 3.6,
+        "iron": 3.2,
+        "zinc": 0.8,
+        "calcium": 84,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "bagel",
+      "name": "Bagel",
+      "emoji": "🥯",
+      "grams": 99,
+      "per100g": {
+        "calories": 257,
+        "protein": 10.0,
+        "fiber": 2.1,
+        "sugar": 5.0,
+        "iron": 3.6,
+        "zinc": 1.0,
+        "calcium": 19,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "croissant",
+      "name": "Croissant",
+      "emoji": "🥐",
+      "grams": 57,
+      "per100g": {
+        "calories": 406,
+        "protein": 8.2,
+        "fiber": 2.6,
+        "sugar": 11.3,
+        "iron": 2.0,
+        "zinc": 0.7,
+        "calcium": 37,
+        "vitaminA": 167,
+        "vitaminC": 0.1,
+        "vitaminB12": 0.2
+      }
+    },
+    {
+      "id": "corntortilla",
+      "name": "Corn tortilla",
+      "emoji": "🫓",
+      "grams": 26,
+      "per100g": {
+        "calories": 218,
+        "protein": 5.7,
+        "fiber": 6.3,
+        "sugar": 0.9,
+        "iron": 1.2,
+        "zinc": 1.3,
+        "calcium": 81,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "flourtortilla",
+      "name": "Flour tortilla",
+      "emoji": "🫓",
+      "grams": 49,
+      "per100g": {
+        "calories": 306,
+        "protein": 8.2,
+        "fiber": 3.5,
+        "sugar": 3.2,
+        "iron": 3.6,
+        "zinc": 0.7,
+        "calcium": 146,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "whitepasta",
+      "name": "Pasta (cooked)",
+      "emoji": "🍝",
+      "grams": 140,
+      "per100g": {
+        "calories": 158,
+        "protein": 5.8,
+        "fiber": 1.8,
+        "sugar": 0.6,
+        "iron": 1.3,
+        "zinc": 0.7,
+        "calcium": 7,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "wwpasta",
+      "name": "Whole-wheat pasta (cooked)",
+      "emoji": "🍝",
+      "grams": 140,
+      "per100g": {
+        "calories": 124,
+        "protein": 5.3,
+        "fiber": 3.9,
+        "sugar": 0.8,
+        "iron": 1.3,
+        "zinc": 0.8,
+        "calcium": 15,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "ramen",
+      "name": "Ramen noodles",
+      "emoji": "🍜",
+      "grams": 85,
+      "per100g": {
+        "calories": 436,
+        "protein": 9.4,
+        "fiber": 2.0,
+        "sugar": 1.9,
+        "iron": 4.2,
+        "zinc": 0.6,
+        "calcium": 22,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "ricenoodles",
+      "name": "Rice noodles (cooked)",
+      "emoji": "🍜",
+      "grams": 176,
+      "per100g": {
+        "calories": 109,
+        "protein": 0.9,
+        "fiber": 1.0,
+        "sugar": 0.1,
+        "iron": 0.2,
+        "zinc": 0.3,
+        "calcium": 4,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "soba",
+      "name": "Soba noodles (cooked)",
+      "emoji": "🍜",
+      "grams": 114,
+      "per100g": {
+        "calories": 99,
+        "protein": 5.1,
+        "fiber": 1.5,
+        "sugar": 0.4,
+        "iron": 0.5,
+        "zinc": 0.1,
+        "calcium": 4,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "gnocchi",
+      "name": "Gnocchi",
+      "emoji": "🥟",
+      "grams": 150,
+      "per100g": {
+        "calories": 133,
+        "protein": 3.0,
+        "fiber": 1.5,
+        "sugar": 0.4,
+        "iron": 0.8,
+        "zinc": 0.4,
+        "calcium": 15,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "crackers",
+      "name": "Whole-wheat crackers",
+      "emoji": "🍘",
+      "grams": 30,
+      "per100g": {
+        "calories": 427,
+        "protein": 10.0,
+        "fiber": 10.5,
+        "sugar": 0.4,
+        "iron": 3.3,
+        "zinc": 2.5,
+        "calcium": 50,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "ricecakes",
+      "name": "Rice cakes",
+      "emoji": "🍘",
+      "grams": 18,
+      "per100g": {
+        "calories": 387,
+        "protein": 8.2,
+        "fiber": 4.2,
+        "sugar": 0.9,
+        "iron": 1.5,
+        "zinc": 1.8,
+        "calcium": 11,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "popcorn",
+      "name": "Popcorn (air-popped)",
+      "emoji": "🍿",
+      "grams": 28,
+      "per100g": {
+        "calories": 387,
+        "protein": 12.9,
+        "fiber": 14.5,
+        "sugar": 0.9,
+        "iron": 3.2,
+        "zinc": 3.1,
+        "calcium": 7,
+        "vitaminA": 10,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pretzels",
+      "name": "Pretzels",
+      "emoji": "🥨",
+      "grams": 60,
+      "per100g": {
+        "calories": 380,
+        "protein": 10.0,
+        "fiber": 2.8,
+        "sugar": 2.2,
+        "iron": 4.6,
+        "zinc": 1.0,
+        "calcium": 36,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pancake",
+      "name": "Pancake",
+      "emoji": "🥞",
+      "grams": 77,
+      "per100g": {
+        "calories": 227,
+        "protein": 6.4,
+        "fiber": 1.4,
+        "sugar": 6.0,
+        "iron": 1.7,
+        "zinc": 0.6,
+        "calcium": 219,
+        "vitaminA": 70,
+        "vitaminC": 0.3,
+        "vitaminB12": 0.2
+      }
+    },
+    {
+      "id": "waffle",
+      "name": "Waffle",
+      "emoji": "🧇",
+      "grams": 75,
+      "per100g": {
+        "calories": 291,
+        "protein": 7.9,
+        "fiber": 1.7,
+        "sugar": 8.0,
+        "iron": 2.4,
+        "zinc": 0.7,
+        "calcium": 191,
+        "vitaminA": 110,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "egg",
+      "name": "Egg (boiled)",
+      "emoji": "🥚",
+      "grams": 50,
+      "per100g": {
+        "calories": 155,
+        "protein": 13.0,
+        "fiber": 0.0,
+        "sugar": 1.1,
+        "iron": 1.2,
+        "zinc": 1.1,
+        "calcium": 50,
+        "vitaminA": 149,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.1
+      }
+    },
+    {
+      "id": "eggwhite",
+      "name": "Egg white",
+      "emoji": "🥚",
+      "grams": 33,
+      "per100g": {
+        "calories": 52,
+        "protein": 10.9,
+        "fiber": 0.0,
+        "sugar": 0.7,
+        "iron": 0.1,
+        "zinc": 0.0,
+        "calcium": 7,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken breast (cooked)",
+      "emoji": "🍗",
+      "grams": 85,
+      "per100g": {
+        "calories": 165,
+        "protein": 31.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 1.0,
+        "zinc": 1.0,
+        "calcium": 15,
+        "vitaminA": 9,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "chickenthigh",
+      "name": "Chicken thigh (cooked)",
+      "emoji": "🍗",
+      "grams": 85,
+      "per100g": {
+        "calories": 209,
+        "protein": 26.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 1.3,
+        "zinc": 2.4,
+        "calcium": 11,
+        "vitaminA": 18,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.6
+      }
+    },
+    {
+      "id": "turkey",
+      "name": "Turkey breast (cooked)",
+      "emoji": "🦃",
+      "grams": 85,
+      "per100g": {
+        "calories": 135,
+        "protein": 30.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.7,
+        "zinc": 1.7,
+        "calcium": 6,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.4
+      }
+    },
+    {
+      "id": "duck",
+      "name": "Duck (roasted)",
+      "emoji": "🍗",
+      "grams": 85,
+      "per100g": {
+        "calories": 337,
+        "protein": 19.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 2.7,
+        "zinc": 1.9,
+        "calcium": 11,
+        "vitaminA": 63,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "steak",
+      "name": "Beef steak (cooked)",
+      "emoji": "🥩",
+      "grams": 85,
+      "per100g": {
+        "calories": 271,
+        "protein": 26.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 2.6,
+        "zinc": 6.0,
+        "calcium": 18,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.6
+      }
+    },
+    {
+      "id": "groundbeef",
+      "name": "Ground beef (cooked)",
+      "emoji": "🥩",
+      "grams": 85,
+      "per100g": {
+        "calories": 250,
+        "protein": 26.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 2.6,
+        "zinc": 6.2,
+        "calcium": 18,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.6
+      }
+    },
+    {
+      "id": "beefroast",
+      "name": "Beef roast (cooked)",
+      "emoji": "🥩",
+      "grams": 85,
+      "per100g": {
+        "calories": 216,
+        "protein": 29.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 2.8,
+        "zinc": 7.6,
+        "calcium": 16,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.9
+      }
+    },
+    {
+      "id": "porkchop",
+      "name": "Pork chop (cooked)",
+      "emoji": "🥩",
+      "grams": 85,
+      "per100g": {
+        "calories": 231,
+        "protein": 25.7,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.9,
+        "zinc": 2.4,
+        "calcium": 15,
+        "vitaminA": 2,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.7
+      }
+    },
+    {
+      "id": "porktenderloin",
+      "name": "Pork tenderloin (cooked)",
+      "emoji": "🥩",
+      "grams": 85,
+      "per100g": {
+        "calories": 143,
+        "protein": 26.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 1.0,
+        "zinc": 2.3,
+        "calcium": 6,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.6
+      }
+    },
+    {
+      "id": "ham",
+      "name": "Ham",
+      "emoji": "🍖",
+      "grams": 56,
+      "per100g": {
+        "calories": 145,
+        "protein": 20.9,
+        "fiber": 0.0,
+        "sugar": 1.5,
+        "iron": 1.0,
+        "zinc": 2.0,
+        "calcium": 7,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.6
+      }
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon",
+      "emoji": "🥓",
+      "grams": 24,
+      "per100g": {
+        "calories": 541,
+        "protein": 37.0,
+        "fiber": 0.0,
+        "sugar": 1.4,
+        "iron": 1.4,
+        "zinc": 3.5,
+        "calcium": 11,
+        "vitaminA": 11,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.2
+      }
+    },
+    {
+      "id": "sausage",
+      "name": "Sausage",
+      "emoji": "🌭",
+      "grams": 60,
+      "per100g": {
+        "calories": 301,
+        "protein": 12.0,
+        "fiber": 0.0,
+        "sugar": 1.0,
+        "iron": 1.1,
+        "zinc": 2.0,
+        "calcium": 10,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.9
+      }
+    },
+    {
+      "id": "hotdog",
+      "name": "Hot dog",
+      "emoji": "🌭",
+      "grams": 52,
+      "per100g": {
+        "calories": 290,
+        "protein": 10.4,
+        "fiber": 0.0,
+        "sugar": 1.5,
+        "iron": 1.2,
+        "zinc": 1.8,
+        "calcium": 12,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.9
+      }
+    },
+    {
+      "id": "salami",
+      "name": "Salami",
+      "emoji": "🍖",
+      "grams": 28,
+      "per100g": {
+        "calories": 336,
+        "protein": 21.7,
+        "fiber": 0.0,
+        "sugar": 1.0,
+        "iron": 1.5,
+        "zinc": 2.9,
+        "calcium": 10,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.9
+      }
+    },
+    {
+      "id": "lamb",
+      "name": "Lamb (cooked)",
+      "emoji": "🥩",
+      "grams": 85,
+      "per100g": {
+        "calories": 294,
+        "protein": 25.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 1.9,
+        "zinc": 4.5,
+        "calcium": 17,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.6
+      }
+    },
+    {
+      "id": "veal",
+      "name": "Veal (cooked)",
+      "emoji": "🥩",
+      "grams": 85,
+      "per100g": {
+        "calories": 172,
+        "protein": 30.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 1.0,
+        "zinc": 3.6,
+        "calcium": 24,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.4
+      }
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon (cooked)",
+      "emoji": "🐟",
+      "grams": 85,
+      "per100g": {
+        "calories": 206,
+        "protein": 22.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.3,
+        "zinc": 0.4,
+        "calcium": 15,
+        "vitaminA": 59,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.8
+      }
+    },
+    {
+      "id": "tuna",
+      "name": "Tuna (fresh, cooked)",
+      "emoji": "🐟",
+      "grams": 85,
+      "per100g": {
+        "calories": 132,
+        "protein": 28.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.9,
+        "zinc": 0.5,
+        "calcium": 4,
+        "vitaminA": 20,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.2
+      }
+    },
+    {
+      "id": "cannedtuna",
+      "name": "Canned tuna (in water)",
+      "emoji": "🐟",
+      "grams": 85,
+      "per100g": {
+        "calories": 116,
+        "protein": 25.5,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 1.3,
+        "zinc": 0.5,
+        "calcium": 11,
+        "vitaminA": 17,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.5
+      }
+    },
+    {
+      "id": "cod",
+      "name": "Cod (cooked)",
+      "emoji": "🐟",
+      "grams": 85,
+      "per100g": {
+        "calories": 105,
+        "protein": 22.8,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.5,
+        "zinc": 0.6,
+        "calcium": 12,
+        "vitaminA": 12,
+        "vitaminC": 1.0,
+        "vitaminB12": 1.1
+      }
+    },
+    {
+      "id": "tilapia",
+      "name": "Tilapia (cooked)",
+      "emoji": "🐟",
+      "grams": 85,
+      "per100g": {
+        "calories": 128,
+        "protein": 26.2,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.7,
+        "zinc": 0.4,
+        "calcium": 14,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.9
+      }
+    },
+    {
+      "id": "trout",
+      "name": "Trout (cooked)",
+      "emoji": "🐟",
+      "grams": 85,
+      "per100g": {
+        "calories": 168,
+        "protein": 23.3,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.4,
+        "zinc": 0.8,
+        "calcium": 55,
+        "vitaminA": 16,
+        "vitaminC": 0.5,
+        "vitaminB12": 5.4
+      }
+    },
+    {
+      "id": "sardines",
+      "name": "Sardines (canned)",
+      "emoji": "🐟",
+      "grams": 60,
+      "per100g": {
+        "calories": 208,
+        "protein": 24.6,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 2.9,
+        "zinc": 1.3,
+        "calcium": 382,
+        "vitaminA": 32,
+        "vitaminC": 0.0,
+        "vitaminB12": 8.9
+      }
+    },
+    {
+      "id": "mackerel",
+      "name": "Mackerel (cooked)",
+      "emoji": "🐟",
+      "grams": 85,
+      "per100g": {
+        "calories": 262,
+        "protein": 24.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 1.6,
+        "zinc": 0.9,
+        "calcium": 15,
+        "vitaminA": 54,
+        "vitaminC": 0.4,
+        "vitaminB12": 19.0
+      }
+    },
+    {
+      "id": "halibut",
+      "name": "Halibut (cooked)",
+      "emoji": "🐟",
+      "grams": 85,
+      "per100g": {
+        "calories": 111,
+        "protein": 22.5,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.2,
+        "zinc": 0.4,
+        "calcium": 9,
+        "vitaminA": 23,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.3
+      }
+    },
+    {
+      "id": "shrimp",
+      "name": "Shrimp (cooked)",
+      "emoji": "🦐",
+      "grams": 85,
+      "per100g": {
+        "calories": 99,
+        "protein": 24.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.5,
+        "zinc": 1.6,
+        "calcium": 70,
+        "vitaminA": 54,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.1
+      }
+    },
+    {
+      "id": "crab",
+      "name": "Crab (cooked)",
+      "emoji": "🦀",
+      "grams": 85,
+      "per100g": {
+        "calories": 97,
+        "protein": 19.4,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.7,
+        "zinc": 7.6,
+        "calcium": 59,
+        "vitaminA": 2,
+        "vitaminC": 7.6,
+        "vitaminB12": 11.5
+      }
+    },
+    {
+      "id": "lobster",
+      "name": "Lobster (cooked)",
+      "emoji": "🦞",
+      "grams": 85,
+      "per100g": {
+        "calories": 89,
+        "protein": 19.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.3,
+        "zinc": 4.1,
+        "calcium": 96,
+        "vitaminA": 1,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.4
+      }
+    },
+    {
+      "id": "scallops",
+      "name": "Scallops (cooked)",
+      "emoji": "🦪",
+      "grams": 85,
+      "per100g": {
+        "calories": 111,
+        "protein": 20.5,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.6,
+        "zinc": 1.5,
+        "calcium": 10,
+        "vitaminA": 2,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.0
+      }
+    },
+    {
+      "id": "mussels",
+      "name": "Mussels (cooked)",
+      "emoji": "🦪",
+      "grams": 85,
+      "per100g": {
+        "calories": 172,
+        "protein": 24.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 6.7,
+        "zinc": 2.7,
+        "calcium": 33,
+        "vitaminA": 91,
+        "vitaminC": 13.6,
+        "vitaminB12": 24.0
+      }
+    },
+    {
+      "id": "oysters",
+      "name": "Oysters",
+      "emoji": "🦪",
+      "grams": 85,
+      "per100g": {
+        "calories": 102,
+        "protein": 10.7,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 7.8,
+        "zinc": 78.0,
+        "calcium": 59,
+        "vitaminA": 25,
+        "vitaminC": 8.0,
+        "vitaminB12": 16.0
+      }
+    },
+    {
+      "id": "squid",
+      "name": "Squid (cooked)",
+      "emoji": "🦑",
+      "grams": 85,
+      "per100g": {
+        "calories": 92,
+        "protein": 15.6,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.7,
+        "zinc": 1.5,
+        "calcium": 32,
+        "vitaminA": 10,
+        "vitaminC": 4.7,
+        "vitaminB12": 1.3
+      }
+    },
+    {
+      "id": "tofu",
+      "name": "Tofu (firm)",
+      "emoji": "🧊",
+      "grams": 85,
+      "per100g": {
+        "calories": 76,
+        "protein": 8.0,
+        "fiber": 0.3,
+        "sugar": 0.6,
+        "iron": 1.6,
+        "zinc": 0.8,
+        "calcium": 350,
+        "vitaminA": 0,
+        "vitaminC": 0.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "tempeh",
+      "name": "Tempeh",
+      "emoji": "🧆",
+      "grams": 84,
+      "per100g": {
+        "calories": 193,
+        "protein": 20.3,
+        "fiber": 4.5,
+        "sugar": 0.0,
+        "iron": 2.7,
+        "zinc": 1.1,
+        "calcium": 111,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "seitan",
+      "name": "Seitan",
+      "emoji": "🍖",
+      "grams": 85,
+      "per100g": {
+        "calories": 370,
+        "protein": 75.0,
+        "fiber": 6.0,
+        "sugar": 0.0,
+        "iron": 5.2,
+        "zinc": 0.8,
+        "calcium": 142,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "lentils",
+      "name": "Lentils (cooked)",
+      "emoji": "🫘",
+      "grams": 99,
+      "per100g": {
+        "calories": 116,
+        "protein": 9.0,
+        "fiber": 7.9,
+        "sugar": 1.8,
+        "iron": 3.3,
+        "zinc": 1.3,
+        "calcium": 19,
+        "vitaminA": 0,
+        "vitaminC": 1.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "chickpeas",
+      "name": "Chickpeas (cooked)",
+      "emoji": "🫘",
+      "grams": 82,
+      "per100g": {
+        "calories": 164,
+        "protein": 8.9,
+        "fiber": 7.6,
+        "sugar": 4.8,
+        "iron": 2.9,
+        "zinc": 1.5,
+        "calcium": 49,
+        "vitaminA": 1,
+        "vitaminC": 1.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "blackbeans",
+      "name": "Black beans (cooked)",
+      "emoji": "🫘",
+      "grams": 86,
+      "per100g": {
+        "calories": 132,
+        "protein": 8.9,
+        "fiber": 8.7,
+        "sugar": 0.3,
+        "iron": 2.1,
+        "zinc": 1.1,
+        "calcium": 27,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "kidneybeans",
+      "name": "Kidney beans (cooked)",
+      "emoji": "🫘",
+      "grams": 89,
+      "per100g": {
+        "calories": 127,
+        "protein": 8.7,
+        "fiber": 6.4,
+        "sugar": 0.3,
+        "iron": 2.9,
+        "zinc": 1.1,
+        "calcium": 28,
+        "vitaminA": 0,
+        "vitaminC": 1.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pintobeans",
+      "name": "Pinto beans (cooked)",
+      "emoji": "🫘",
+      "grams": 85,
+      "per100g": {
+        "calories": 143,
+        "protein": 9.0,
+        "fiber": 9.0,
+        "sugar": 0.3,
+        "iron": 2.1,
+        "zinc": 1.0,
+        "calcium": 46,
+        "vitaminA": 0,
+        "vitaminC": 0.8,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "whitebeans",
+      "name": "White beans (cooked)",
+      "emoji": "🫘",
+      "grams": 90,
+      "per100g": {
+        "calories": 139,
+        "protein": 9.7,
+        "fiber": 6.3,
+        "sugar": 0.3,
+        "iron": 3.7,
+        "zinc": 1.4,
+        "calcium": 90,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "hummus",
+      "name": "Hummus",
+      "emoji": "🫙",
+      "grams": 30,
+      "per100g": {
+        "calories": 166,
+        "protein": 7.9,
+        "fiber": 6.0,
+        "sugar": 0.3,
+        "iron": 2.4,
+        "zinc": 1.8,
+        "calcium": 38,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "falafel",
+      "name": "Falafel",
+      "emoji": "🧆",
+      "grams": 51,
+      "per100g": {
+        "calories": 333,
+        "protein": 13.3,
+        "fiber": 4.9,
+        "sugar": 1.0,
+        "iron": 3.4,
+        "zinc": 1.5,
+        "calcium": 54,
+        "vitaminA": 1,
+        "vitaminC": 1.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "peanutbutter",
+      "name": "Peanut butter",
+      "emoji": "🥜",
+      "grams": 32,
+      "per100g": {
+        "calories": 588,
+        "protein": 25.0,
+        "fiber": 6.0,
+        "sugar": 9.2,
+        "iron": 1.9,
+        "zinc": 2.5,
+        "calcium": 43,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "almondbutter",
+      "name": "Almond butter",
+      "emoji": "🥜",
+      "grams": 32,
+      "per100g": {
+        "calories": 614,
+        "protein": 21.0,
+        "fiber": 10.3,
+        "sugar": 4.4,
+        "iron": 3.5,
+        "zinc": 3.3,
+        "calcium": 347,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "proteinpowder",
+      "name": "Whey protein powder",
+      "emoji": "🥛",
+      "grams": 30,
+      "per100g": {
+        "calories": 400,
+        "protein": 80.0,
+        "fiber": 1.0,
+        "sugar": 5.0,
+        "iron": 1.0,
+        "zinc": 2.0,
+        "calcium": 500,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.5
+      }
+    },
+    {
+      "id": "veggieburger",
+      "name": "Veggie burger patty",
+      "emoji": "🍔",
+      "grams": 70,
+      "per100g": {
+        "calories": 177,
+        "protein": 15.0,
+        "fiber": 3.4,
+        "sugar": 0.7,
+        "iron": 2.9,
+        "zinc": 0.9,
+        "calcium": 96,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.4
+      }
+    },
+    {
+      "id": "beanburger",
+      "name": "Black-bean burger patty",
+      "emoji": "🍔",
+      "grams": 78,
+      "per100g": {
+        "calories": 212,
+        "protein": 11.0,
+        "fiber": 5.0,
+        "sugar": 1.0,
+        "iron": 2.3,
+        "zinc": 0.9,
+        "calcium": 50,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "milk",
+      "name": "Milk (2%)",
+      "emoji": "🥛",
+      "grams": 244,
+      "per100g": {
+        "calories": 50,
+        "protein": 3.3,
+        "fiber": 0.0,
+        "sugar": 4.9,
+        "iron": 0.0,
+        "zinc": 0.4,
+        "calcium": 120,
+        "vitaminA": 55,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.5
+      }
+    },
+    {
+      "id": "wholemilk",
+      "name": "Whole milk",
+      "emoji": "🥛",
+      "grams": 244,
+      "per100g": {
+        "calories": 61,
+        "protein": 3.2,
+        "fiber": 0.0,
+        "sugar": 5.1,
+        "iron": 0.0,
+        "zinc": 0.4,
+        "calcium": 113,
+        "vitaminA": 46,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.5
+      }
+    },
+    {
+      "id": "skimmilk",
+      "name": "Skim milk",
+      "emoji": "🥛",
+      "grams": 245,
+      "per100g": {
+        "calories": 34,
+        "protein": 3.4,
+        "fiber": 0.0,
+        "sugar": 5.1,
+        "iron": 0.0,
+        "zinc": 0.4,
+        "calcium": 122,
+        "vitaminA": 61,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.5
+      }
+    },
+    {
+      "id": "soymilk",
+      "name": "Soy milk",
+      "emoji": "🥛",
+      "grams": 243,
+      "per100g": {
+        "calories": 54,
+        "protein": 3.3,
+        "fiber": 0.6,
+        "sugar": 4.0,
+        "iron": 0.6,
+        "zinc": 0.3,
+        "calcium": 123,
+        "vitaminA": 56,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.2
+      }
+    },
+    {
+      "id": "almondmilk",
+      "name": "Almond milk",
+      "emoji": "🥛",
+      "grams": 240,
+      "per100g": {
+        "calories": 17,
+        "protein": 0.6,
+        "fiber": 0.4,
+        "sugar": 2.0,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 184,
+        "vitaminA": 63,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "oatmilk",
+      "name": "Oat milk",
+      "emoji": "🥛",
+      "grams": 240,
+      "per100g": {
+        "calories": 48,
+        "protein": 1.0,
+        "fiber": 0.8,
+        "sugar": 7.0,
+        "iron": 0.3,
+        "zinc": 0.2,
+        "calcium": 148,
+        "vitaminA": 90,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.5
+      }
+    },
+    {
+      "id": "yogurt",
+      "name": "Greek yogurt (plain)",
+      "emoji": "🥛",
+      "grams": 170,
+      "per100g": {
+        "calories": 73,
+        "protein": 9.9,
+        "fiber": 0.0,
+        "sugar": 3.6,
+        "iron": 0.0,
+        "zinc": 0.5,
+        "calcium": 110,
+        "vitaminA": 1,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.8
+      }
+    },
+    {
+      "id": "plainyogurt",
+      "name": "Yogurt (plain)",
+      "emoji": "🥛",
+      "grams": 170,
+      "per100g": {
+        "calories": 61,
+        "protein": 3.5,
+        "fiber": 0.0,
+        "sugar": 4.7,
+        "iron": 0.1,
+        "zinc": 0.6,
+        "calcium": 121,
+        "vitaminA": 27,
+        "vitaminC": 0.5,
+        "vitaminB12": 0.4
+      }
+    },
+    {
+      "id": "vanillayogurt",
+      "name": "Yogurt (vanilla)",
+      "emoji": "🍦",
+      "grams": 170,
+      "per100g": {
+        "calories": 86,
+        "protein": 3.5,
+        "fiber": 0.0,
+        "sugar": 12.0,
+        "iron": 0.1,
+        "zinc": 0.6,
+        "calcium": 120,
+        "vitaminA": 25,
+        "vitaminC": 0.6,
+        "vitaminB12": 0.4
+      }
+    },
+    {
+      "id": "kefir",
+      "name": "Kefir",
+      "emoji": "🥛",
+      "grams": 243,
+      "per100g": {
+        "calories": 41,
+        "protein": 3.8,
+        "fiber": 0.0,
+        "sugar": 4.6,
+        "iron": 0.0,
+        "zinc": 0.5,
+        "calcium": 130,
+        "vitaminA": 60,
+        "vitaminC": 0.2,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "cheddar",
+      "name": "Cheddar cheese",
+      "emoji": "🧀",
+      "grams": 28,
+      "per100g": {
+        "calories": 403,
+        "protein": 24.9,
+        "fiber": 0.0,
+        "sugar": 0.5,
+        "iron": 0.7,
+        "zinc": 3.1,
+        "calcium": 721,
+        "vitaminA": 265,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.8
+      }
+    },
+    {
+      "id": "mozzarella",
+      "name": "Mozzarella",
+      "emoji": "🧀",
+      "grams": 28,
+      "per100g": {
+        "calories": 280,
+        "protein": 28.0,
+        "fiber": 0.0,
+        "sugar": 1.0,
+        "iron": 0.2,
+        "zinc": 2.9,
+        "calcium": 505,
+        "vitaminA": 174,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.3
+      }
+    },
+    {
+      "id": "swisscheese",
+      "name": "Swiss cheese",
+      "emoji": "🧀",
+      "grams": 28,
+      "per100g": {
+        "calories": 380,
+        "protein": 26.9,
+        "fiber": 0.0,
+        "sugar": 1.3,
+        "iron": 0.2,
+        "zinc": 4.4,
+        "calcium": 791,
+        "vitaminA": 220,
+        "vitaminC": 0.0,
+        "vitaminB12": 3.1
+      }
+    },
+    {
+      "id": "parmesan",
+      "name": "Parmesan",
+      "emoji": "🧀",
+      "grams": 10,
+      "per100g": {
+        "calories": 431,
+        "protein": 38.5,
+        "fiber": 0.0,
+        "sugar": 0.9,
+        "iron": 0.8,
+        "zinc": 3.9,
+        "calcium": 1184,
+        "vitaminA": 207,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.2
+      }
+    },
+    {
+      "id": "feta",
+      "name": "Feta cheese",
+      "emoji": "🧀",
+      "grams": 28,
+      "per100g": {
+        "calories": 264,
+        "protein": 14.2,
+        "fiber": 0.0,
+        "sugar": 4.1,
+        "iron": 0.7,
+        "zinc": 2.9,
+        "calcium": 493,
+        "vitaminA": 125,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.7
+      }
+    },
+    {
+      "id": "goatcheese",
+      "name": "Goat cheese",
+      "emoji": "🧀",
+      "grams": 28,
+      "per100g": {
+        "calories": 364,
+        "protein": 21.6,
+        "fiber": 0.0,
+        "sugar": 0.9,
+        "iron": 1.9,
+        "zinc": 0.7,
+        "calcium": 298,
+        "vitaminA": 407,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.2
+      }
+    },
+    {
+      "id": "brie",
+      "name": "Brie",
+      "emoji": "🧀",
+      "grams": 28,
+      "per100g": {
+        "calories": 334,
+        "protein": 20.8,
+        "fiber": 0.0,
+        "sugar": 0.5,
+        "iron": 0.5,
+        "zinc": 2.4,
+        "calcium": 184,
+        "vitaminA": 174,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.7
+      }
+    },
+    {
+      "id": "creamcheese",
+      "name": "Cream cheese",
+      "emoji": "🧀",
+      "grams": 28,
+      "per100g": {
+        "calories": 342,
+        "protein": 5.9,
+        "fiber": 0.0,
+        "sugar": 3.2,
+        "iron": 0.1,
+        "zinc": 0.5,
+        "calcium": 98,
+        "vitaminA": 308,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "cottagecheese",
+      "name": "Cottage cheese",
+      "emoji": "🥣",
+      "grams": 113,
+      "per100g": {
+        "calories": 98,
+        "protein": 11.1,
+        "fiber": 0.0,
+        "sugar": 2.7,
+        "iron": 0.1,
+        "zinc": 0.4,
+        "calcium": 83,
+        "vitaminA": 37,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.4
+      }
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta",
+      "emoji": "🥣",
+      "grams": 62,
+      "per100g": {
+        "calories": 174,
+        "protein": 11.3,
+        "fiber": 0.0,
+        "sugar": 0.3,
+        "iron": 0.4,
+        "zinc": 1.2,
+        "calcium": 207,
+        "vitaminA": 120,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "emoji": "🧈",
+      "grams": 14,
+      "per100g": {
+        "calories": 717,
+        "protein": 0.9,
+        "fiber": 0.0,
+        "sugar": 0.1,
+        "iron": 0.0,
+        "zinc": 0.1,
+        "calcium": 24,
+        "vitaminA": 684,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.2
+      }
+    },
+    {
+      "id": "sourcream",
+      "name": "Sour cream",
+      "emoji": "🥣",
+      "grams": 30,
+      "per100g": {
+        "calories": 198,
+        "protein": 2.4,
+        "fiber": 0.0,
+        "sugar": 3.4,
+        "iron": 0.1,
+        "zinc": 0.3,
+        "calcium": 101,
+        "vitaminA": 165,
+        "vitaminC": 0.9,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "whippedcream",
+      "name": "Whipped cream",
+      "emoji": "🍦",
+      "grams": 15,
+      "per100g": {
+        "calories": 257,
+        "protein": 3.2,
+        "fiber": 0.0,
+        "sugar": 12.5,
+        "iron": 0.0,
+        "zinc": 0.3,
+        "calcium": 101,
+        "vitaminA": 221,
+        "vitaminC": 0.6,
+        "vitaminB12": 0.2
+      }
+    },
+    {
+      "id": "icecream",
+      "name": "Ice cream (vanilla)",
+      "emoji": "🍨",
+      "grams": 66,
+      "per100g": {
+        "calories": 207,
+        "protein": 3.5,
+        "fiber": 0.7,
+        "sugar": 21.2,
+        "iron": 0.1,
+        "zinc": 0.7,
+        "calcium": 128,
+        "vitaminA": 118,
+        "vitaminC": 0.6,
+        "vitaminB12": 0.4
+      }
+    },
+    {
+      "id": "frozenyogurt",
+      "name": "Frozen yogurt",
+      "emoji": "🍦",
+      "grams": 87,
+      "per100g": {
+        "calories": 127,
+        "protein": 3.0,
+        "fiber": 0.0,
+        "sugar": 20.0,
+        "iron": 0.2,
+        "zinc": 0.4,
+        "calcium": 106,
+        "vitaminA": 45,
+        "vitaminC": 0.7,
+        "vitaminB12": 0.2
+      }
+    },
+    {
+      "id": "almonds",
+      "name": "Almonds",
+      "emoji": "🌰",
+      "grams": 28,
+      "per100g": {
+        "calories": 579,
+        "protein": 21.2,
+        "fiber": 12.5,
+        "sugar": 4.4,
+        "iron": 3.7,
+        "zinc": 3.1,
+        "calcium": 269,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "walnuts",
+      "name": "Walnuts",
+      "emoji": "🌰",
+      "grams": 28,
+      "per100g": {
+        "calories": 654,
+        "protein": 15.2,
+        "fiber": 6.7,
+        "sugar": 2.6,
+        "iron": 2.9,
+        "zinc": 3.1,
+        "calcium": 98,
+        "vitaminA": 1,
+        "vitaminC": 1.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cashews",
+      "name": "Cashews",
+      "emoji": "🌰",
+      "grams": 28,
+      "per100g": {
+        "calories": 553,
+        "protein": 18.2,
+        "fiber": 3.3,
+        "sugar": 5.9,
+        "iron": 6.7,
+        "zinc": 5.8,
+        "calcium": 37,
+        "vitaminA": 0,
+        "vitaminC": 0.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pistachios",
+      "name": "Pistachios",
+      "emoji": "🌰",
+      "grams": 28,
+      "per100g": {
+        "calories": 560,
+        "protein": 20.2,
+        "fiber": 10.6,
+        "sugar": 7.7,
+        "iron": 3.9,
+        "zinc": 2.2,
+        "calcium": 105,
+        "vitaminA": 26,
+        "vitaminC": 5.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pecans",
+      "name": "Pecans",
+      "emoji": "🌰",
+      "grams": 28,
+      "per100g": {
+        "calories": 691,
+        "protein": 9.2,
+        "fiber": 9.6,
+        "sugar": 4.0,
+        "iron": 2.5,
+        "zinc": 4.5,
+        "calcium": 70,
+        "vitaminA": 3,
+        "vitaminC": 1.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "hazelnuts",
+      "name": "Hazelnuts",
+      "emoji": "🌰",
+      "grams": 28,
+      "per100g": {
+        "calories": 628,
+        "protein": 15.0,
+        "fiber": 9.7,
+        "sugar": 4.3,
+        "iron": 4.7,
+        "zinc": 2.5,
+        "calcium": 114,
+        "vitaminA": 1,
+        "vitaminC": 6.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "macadamia",
+      "name": "Macadamia nuts",
+      "emoji": "🌰",
+      "grams": 28,
+      "per100g": {
+        "calories": 718,
+        "protein": 7.9,
+        "fiber": 8.6,
+        "sugar": 4.6,
+        "iron": 3.7,
+        "zinc": 1.3,
+        "calcium": 85,
+        "vitaminA": 0,
+        "vitaminC": 1.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "brazilnuts",
+      "name": "Brazil nuts",
+      "emoji": "🌰",
+      "grams": 28,
+      "per100g": {
+        "calories": 659,
+        "protein": 14.3,
+        "fiber": 7.5,
+        "sugar": 2.3,
+        "iron": 2.4,
+        "zinc": 4.1,
+        "calcium": 160,
+        "vitaminA": 0,
+        "vitaminC": 0.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "peanuts",
+      "name": "Peanuts",
+      "emoji": "🥜",
+      "grams": 28,
+      "per100g": {
+        "calories": 567,
+        "protein": 25.8,
+        "fiber": 8.5,
+        "sugar": 4.7,
+        "iron": 4.6,
+        "zinc": 3.3,
+        "calcium": 92,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "sunflowerseeds",
+      "name": "Sunflower seeds",
+      "emoji": "🌻",
+      "grams": 28,
+      "per100g": {
+        "calories": 584,
+        "protein": 20.8,
+        "fiber": 8.6,
+        "sugar": 2.6,
+        "iron": 5.3,
+        "zinc": 5.0,
+        "calcium": 78,
+        "vitaminA": 3,
+        "vitaminC": 1.4,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pumpkinseeds",
+      "name": "Pumpkin seeds",
+      "emoji": "🎃",
+      "grams": 28,
+      "per100g": {
+        "calories": 559,
+        "protein": 30.2,
+        "fiber": 6.0,
+        "sugar": 1.4,
+        "iron": 8.8,
+        "zinc": 7.8,
+        "calcium": 46,
+        "vitaminA": 1,
+        "vitaminC": 1.9,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "chiaseeds",
+      "name": "Chia seeds",
+      "emoji": "🌱",
+      "grams": 12,
+      "per100g": {
+        "calories": 486,
+        "protein": 16.5,
+        "fiber": 34.4,
+        "sugar": 0.0,
+        "iron": 7.7,
+        "zinc": 4.6,
+        "calcium": 631,
+        "vitaminA": 54,
+        "vitaminC": 1.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "flaxseeds",
+      "name": "Flax seeds",
+      "emoji": "🌱",
+      "grams": 10,
+      "per100g": {
+        "calories": 534,
+        "protein": 18.3,
+        "fiber": 27.3,
+        "sugar": 1.6,
+        "iron": 5.7,
+        "zinc": 4.3,
+        "calcium": 255,
+        "vitaminA": 0,
+        "vitaminC": 0.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "sesameseeds",
+      "name": "Sesame seeds",
+      "emoji": "🌱",
+      "grams": 9,
+      "per100g": {
+        "calories": 573,
+        "protein": 17.7,
+        "fiber": 11.8,
+        "sugar": 0.3,
+        "iron": 14.6,
+        "zinc": 7.8,
+        "calcium": 975,
+        "vitaminA": 3,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "hempseeds",
+      "name": "Hemp seeds",
+      "emoji": "🌱",
+      "grams": 30,
+      "per100g": {
+        "calories": 553,
+        "protein": 31.6,
+        "fiber": 4.0,
+        "sugar": 1.5,
+        "iron": 7.9,
+        "zinc": 9.9,
+        "calcium": 70,
+        "vitaminA": 1,
+        "vitaminC": 0.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "oliveoil",
+      "name": "Olive oil",
+      "emoji": "🫒",
+      "grams": 14,
+      "per100g": {
+        "calories": 884,
+        "protein": 0.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.6,
+        "zinc": 0.0,
+        "calcium": 1,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "canolaoil",
+      "name": "Canola oil",
+      "emoji": "🫗",
+      "grams": 14,
+      "per100g": {
+        "calories": 884,
+        "protein": 0.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.0,
+        "zinc": 0.0,
+        "calcium": 0,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "coconutoil",
+      "name": "Coconut oil",
+      "emoji": "🥥",
+      "grams": 14,
+      "per100g": {
+        "calories": 862,
+        "protein": 0.0,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.0,
+        "zinc": 0.0,
+        "calcium": 0,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "mayo",
+      "name": "Mayonnaise",
+      "emoji": "🥄",
+      "grams": 14,
+      "per100g": {
+        "calories": 680,
+        "protein": 1.0,
+        "fiber": 0.0,
+        "sugar": 0.6,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 8,
+        "vitaminA": 65,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "ketchup",
+      "name": "Ketchup",
+      "emoji": "🍅",
+      "grams": 17,
+      "per100g": {
+        "calories": 101,
+        "protein": 1.0,
+        "fiber": 0.3,
+        "sugar": 21.3,
+        "iron": 0.4,
+        "zinc": 0.2,
+        "calcium": 15,
+        "vitaminA": 26,
+        "vitaminC": 4.1,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "emoji": "🟡",
+      "grams": 10,
+      "per100g": {
+        "calories": 66,
+        "protein": 4.4,
+        "fiber": 4.0,
+        "sugar": 0.9,
+        "iron": 1.6,
+        "zinc": 0.6,
+        "calcium": 63,
+        "vitaminA": 4,
+        "vitaminC": 0.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "soysauce",
+      "name": "Soy sauce",
+      "emoji": "🍶",
+      "grams": 16,
+      "per100g": {
+        "calories": 53,
+        "protein": 8.1,
+        "fiber": 0.8,
+        "sugar": 0.4,
+        "iron": 1.5,
+        "zinc": 0.4,
+        "calcium": 33,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "salsa",
+      "name": "Salsa",
+      "emoji": "🍅",
+      "grams": 36,
+      "per100g": {
+        "calories": 36,
+        "protein": 1.5,
+        "fiber": 1.9,
+        "sugar": 4.0,
+        "iron": 0.6,
+        "zinc": 0.3,
+        "calcium": 30,
+        "vitaminA": 22,
+        "vitaminC": 4.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "guacamole",
+      "name": "Guacamole",
+      "emoji": "🥑",
+      "grams": 60,
+      "per100g": {
+        "calories": 150,
+        "protein": 2.0,
+        "fiber": 6.0,
+        "sugar": 1.0,
+        "iron": 0.6,
+        "zinc": 0.6,
+        "calcium": 13,
+        "vitaminA": 8,
+        "vitaminC": 8.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pesto",
+      "name": "Pesto",
+      "emoji": "🌿",
+      "grams": 16,
+      "per100g": {
+        "calories": 458,
+        "protein": 4.7,
+        "fiber": 1.0,
+        "sugar": 1.7,
+        "iron": 1.3,
+        "zinc": 0.8,
+        "calcium": 220,
+        "vitaminA": 172,
+        "vitaminC": 4.0,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "maplesyrup",
+      "name": "Maple syrup",
+      "emoji": "🍁",
+      "grams": 20,
+      "per100g": {
+        "calories": 260,
+        "protein": 0.0,
+        "fiber": 0.0,
+        "sugar": 60.4,
+        "iron": 0.1,
+        "zinc": 1.5,
+        "calcium": 102,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "emoji": "🍯",
+      "grams": 21,
+      "per100g": {
+        "calories": 304,
+        "protein": 0.3,
+        "fiber": 0.2,
+        "sugar": 82.1,
+        "iron": 0.4,
+        "zinc": 0.2,
+        "calcium": 6,
+        "vitaminA": 0,
+        "vitaminC": 0.5,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "jam",
+      "name": "Strawberry jam",
+      "emoji": "🫙",
+      "grams": 20,
+      "per100g": {
+        "calories": 278,
+        "protein": 0.4,
+        "fiber": 1.1,
+        "sugar": 48.5,
+        "iron": 0.5,
+        "zinc": 0.1,
+        "calcium": 20,
+        "vitaminA": 0,
+        "vitaminC": 8.8,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "chocospread",
+      "name": "Chocolate-hazelnut spread",
+      "emoji": "🍫",
+      "grams": 37,
+      "per100g": {
+        "calories": 539,
+        "protein": 6.3,
+        "fiber": 3.5,
+        "sugar": 56.3,
+        "iron": 4.4,
+        "zinc": 1.1,
+        "calcium": 108,
+        "vitaminA": 1,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "emoji": "🍬",
+      "grams": 4,
+      "per100g": {
+        "calories": 387,
+        "protein": 0.0,
+        "fiber": 0.0,
+        "sugar": 99.8,
+        "iron": 0.1,
+        "zinc": 0.0,
+        "calcium": 1,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "darkchocolate",
+      "name": "Dark chocolate (70%)",
+      "emoji": "🍫",
+      "grams": 20,
+      "per100g": {
+        "calories": 598,
+        "protein": 7.9,
+        "fiber": 10.9,
+        "sugar": 24.0,
+        "iron": 11.9,
+        "zinc": 3.3,
+        "calcium": 73,
+        "vitaminA": 2,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "milkchocolate",
+      "name": "Milk chocolate",
+      "emoji": "🍫",
+      "grams": 25,
+      "per100g": {
+        "calories": 535,
+        "protein": 7.7,
+        "fiber": 3.4,
+        "sugar": 51.5,
+        "iron": 2.4,
+        "zinc": 2.3,
+        "calcium": 189,
+        "vitaminA": 60,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.7
+      }
+    },
+    {
+      "id": "cookie",
+      "name": "Chocolate-chip cookie",
+      "emoji": "🍪",
+      "grams": 30,
+      "per100g": {
+        "calories": 488,
+        "protein": 5.5,
+        "fiber": 1.9,
+        "sugar": 36.2,
+        "iron": 2.8,
+        "zinc": 0.8,
+        "calcium": 25,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "emoji": "🍫",
+      "grams": 56,
+      "per100g": {
+        "calories": 466,
+        "protein": 6.0,
+        "fiber": 2.4,
+        "sugar": 36.0,
+        "iron": 2.2,
+        "zinc": 0.9,
+        "calcium": 30,
+        "vitaminA": 80,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "donut",
+      "name": "Donut",
+      "emoji": "🍩",
+      "grams": 60,
+      "per100g": {
+        "calories": 452,
+        "protein": 4.9,
+        "fiber": 1.5,
+        "sugar": 22.9,
+        "iron": 2.0,
+        "zinc": 0.6,
+        "calcium": 60,
+        "vitaminA": 20,
+        "vitaminC": 0.1,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "muffin",
+      "name": "Blueberry muffin",
+      "emoji": "🧁",
+      "grams": 85,
+      "per100g": {
+        "calories": 377,
+        "protein": 5.4,
+        "fiber": 1.9,
+        "sugar": 30.0,
+        "iron": 1.9,
+        "zinc": 0.5,
+        "calcium": 70,
+        "vitaminA": 40,
+        "vitaminC": 0.2,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "cake",
+      "name": "Vanilla cake",
+      "emoji": "🍰",
+      "grams": 80,
+      "per100g": {
+        "calories": 371,
+        "protein": 5.4,
+        "fiber": 0.8,
+        "sugar": 42.0,
+        "iron": 1.5,
+        "zinc": 0.4,
+        "calcium": 96,
+        "vitaminA": 60,
+        "vitaminC": 0.1,
+        "vitaminB12": 0.1
+      }
+    },
+    {
+      "id": "applepie",
+      "name": "Apple pie",
+      "emoji": "🥧",
+      "grams": 125,
+      "per100g": {
+        "calories": 237,
+        "protein": 1.9,
+        "fiber": 1.4,
+        "sugar": 15.7,
+        "iron": 0.5,
+        "zinc": 0.2,
+        "calcium": 11,
+        "vitaminA": 20,
+        "vitaminC": 1.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "granolabar",
+      "name": "Granola bar",
+      "emoji": "🍫",
+      "grams": 40,
+      "per100g": {
+        "calories": 471,
+        "protein": 8.0,
+        "fiber": 5.0,
+        "sugar": 24.0,
+        "iron": 2.5,
+        "zinc": 1.6,
+        "calcium": 61,
+        "vitaminA": 2,
+        "vitaminC": 0.2,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "chips",
+      "name": "Potato chips",
+      "emoji": "🍟",
+      "grams": 28,
+      "per100g": {
+        "calories": 536,
+        "protein": 7.0,
+        "fiber": 4.8,
+        "sugar": 0.3,
+        "iron": 1.6,
+        "zinc": 1.1,
+        "calcium": 24,
+        "vitaminA": 0,
+        "vitaminC": 18.6,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "fries",
+      "name": "French fries",
+      "emoji": "🍟",
+      "grams": 117,
+      "per100g": {
+        "calories": 312,
+        "protein": 3.4,
+        "fiber": 3.8,
+        "sugar": 0.3,
+        "iron": 0.8,
+        "zinc": 0.5,
+        "calcium": 12,
+        "vitaminA": 0,
+        "vitaminC": 9.7,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza slice (cheese)",
+      "emoji": "🍕",
+      "grams": 107,
+      "per100g": {
+        "calories": 266,
+        "protein": 11.0,
+        "fiber": 2.3,
+        "sugar": 3.6,
+        "iron": 2.5,
+        "zinc": 1.4,
+        "calcium": 188,
+        "vitaminA": 74,
+        "vitaminC": 1.0,
+        "vitaminB12": 0.4
+      }
+    },
+    {
+      "id": "burger",
+      "name": "Hamburger",
+      "emoji": "🍔",
+      "grams": 110,
+      "per100g": {
+        "calories": 295,
+        "protein": 17.0,
+        "fiber": 1.1,
+        "sugar": 5.0,
+        "iron": 2.4,
+        "zinc": 3.5,
+        "calcium": 126,
+        "vitaminA": 10,
+        "vitaminC": 0.5,
+        "vitaminB12": 1.3
+      }
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee (black)",
+      "emoji": "☕",
+      "grams": 240,
+      "per100g": {
+        "calories": 1,
+        "protein": 0.1,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.0,
+        "zinc": 0.0,
+        "calcium": 2,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "greentea",
+      "name": "Green tea",
+      "emoji": "🍵",
+      "grams": 240,
+      "per100g": {
+        "calories": 1,
+        "protein": 0.2,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.0,
+        "zinc": 0.0,
+        "calcium": 0,
+        "vitaminA": 0,
+        "vitaminC": 0.3,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "cola",
+      "name": "Cola",
+      "emoji": "🥤",
+      "grams": 355,
+      "per100g": {
+        "calories": 42,
+        "protein": 0.0,
+        "fiber": 0.0,
+        "sugar": 10.6,
+        "iron": 0.0,
+        "zinc": 0.0,
+        "calcium": 2,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "oatcereal",
+      "name": "Oat cereal (Cheerios-style)",
+      "emoji": "🥣",
+      "grams": 28,
+      "per100g": {
+        "calories": 379,
+        "protein": 12.1,
+        "fiber": 9.4,
+        "sugar": 4.6,
+        "iron": 15.3,
+        "zinc": 13.3,
+        "calcium": 357,
+        "vitaminA": 515,
+        "vitaminC": 0.0,
+        "vitaminB12": 6.3
+      }
+    },
+    {
+      "id": "wheatcereal",
+      "name": "Breakfast cereal (wheat flakes)",
+      "emoji": "🥣",
+      "grams": 30,
+      "per100g": {
+        "calories": 363,
+        "protein": 10.0,
+        "fiber": 10.5,
+        "sugar": 10.5,
+        "iron": 10.0,
+        "zinc": 2.5,
+        "calcium": 40,
+        "vitaminA": 300,
+        "vitaminC": 0.0,
+        "vitaminB12": 2.0
+      }
+    },
+    {
+      "id": "choccereal",
+      "name": "Chocolate cereal",
+      "emoji": "🥣",
+      "grams": 30,
+      "per100g": {
+        "calories": 389,
+        "protein": 5.3,
+        "fiber": 4.5,
+        "sugar": 24.9,
+        "iron": 8.0,
+        "zinc": 5.0,
+        "calcium": 110,
+        "vitaminA": 350,
+        "vitaminC": 0.0,
+        "vitaminB12": 1.5
+      }
+    },
+    {
+      "id": "multigrain",
+      "name": "Multigrain bread",
+      "emoji": "🍞",
+      "grams": 32,
+      "per100g": {
+        "calories": 265,
+        "protein": 13.4,
+        "fiber": 7.4,
+        "sugar": 6.4,
+        "iron": 2.5,
+        "zinc": 1.8,
+        "calcium": 100,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "toastbread",
+      "name": "Toast (white)",
+      "emoji": "🍞",
+      "grams": 25,
+      "per100g": {
+        "calories": 293,
+        "protein": 9.0,
+        "fiber": 3.0,
+        "sugar": 5.5,
+        "iron": 3.8,
+        "zinc": 0.8,
+        "calcium": 160,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0
+      }
+    },
+    {
+      "id": "chocolatemilk",
+      "name": "Chocolate milk",
+      "emoji": "🥛",
+      "grams": 250,
+      "per100g": {
+        "calories": 83,
+        "protein": 3.2,
+        "fiber": 0.8,
+        "sugar": 9.7,
+        "iron": 0.2,
+        "zinc": 0.4,
+        "calcium": 109,
+        "vitaminA": 40,
+        "vitaminC": 0.1,
+        "vitaminB12": 0.3
+      }
+    },
+    {
+      "id": "coconutmilk",
+      "name": "Coconut milk drink",
+      "emoji": "🥥",
+      "grams": 240,
+      "per100g": {
+        "calories": 31,
+        "protein": 0.2,
+        "fiber": 0.0,
+        "sugar": 2.5,
+        "iron": 0.3,
+        "zinc": 0.3,
+        "calcium": 188,
+        "vitaminA": 0,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.6
+      }
+    },
+    {
+      "id": "ricemilk",
+      "name": "Rice milk",
+      "emoji": "🥛",
+      "grams": 240,
+      "per100g": {
+        "calories": 47,
+        "protein": 0.3,
+        "fiber": 0.3,
+        "sugar": 5.3,
+        "iron": 0.2,
+        "zinc": 0.1,
+        "calcium": 118,
+        "vitaminA": 63,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.6
+      }
+    },
+    {
+      "id": "stringcheese",
+      "name": "String cheese",
+      "emoji": "🧀",
+      "grams": 28,
+      "per100g": {
+        "calories": 322,
+        "protein": 24.0,
+        "fiber": 0.0,
+        "sugar": 1.0,
+        "iron": 0.2,
+        "zinc": 2.9,
+        "calcium": 620,
+        "vitaminA": 180,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.9
+      }
+    },
+    {
+      "id": "babybel",
+      "name": "Mini cheese round",
+      "emoji": "🧀",
+      "grams": 20,
+      "per100g": {
+        "calories": 300,
+        "protein": 22.5,
+        "fiber": 0.0,
+        "sugar": 0.0,
+        "iron": 0.2,
+        "zinc": 2.5,
+        "calcium": 600,
+        "vitaminA": 170,
+        "vitaminC": 0.0,
+        "vitaminB12": 0.8
+      }
+    }
+  ]
+}
